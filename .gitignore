@@ -1,0 +1,42 @@
+# Entornos y archivos generados
+.venv/
+venv/
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Credenciales, inventarios y bases de datos locales
+config.json
+auth.json
+bridge_auth.json
+network_identity.json
+devices_by_network.json
+devices.json
+known_devices.json
+network_profiles.json
+blocked.json
+oui.json
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite3-*
+*.db-*
+*.lock
+*.log
+.env
+.env.*
+!.env.example
+
+# Respaldos y paquetes
+update_backups/
+*.bak
+*.bak-*
+*.backup-*
+*.update-*
+*.zip
+data/
+build/
+dist/
+.DS_Store
+Thumbs.db

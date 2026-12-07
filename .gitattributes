@@ -1,0 +1,3 @@
+# Conservar los bytes de la distribucion para validar sus sumas SHA-256.
+# Los scripts .sh del paquete ya utilizan saltos de linea LF.
+* -text

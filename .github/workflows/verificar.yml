@@ -1,0 +1,24 @@
+name: Verificar NetWatch
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  codigo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verificar fuentes y preparacion
+        run: python -m unittest discover -s tests -p 'test_*.py'
+      - name: Verificar perfiles e historial
+        run: python tests/check_profile_history.py
+      - name: Revisar scripts de Linux
+        run: bash -n scripts/iniciar_host.sh python/instalar.sh
+      - name: Verificar contrato del sketch con dobles locales
+        run: |
+          g++ -std=c++17 -Wall -Wextra -Werror -I tests/firmware_stubs tests/check_firmware.cpp -o /tmp/netwatch-firmware-check
+          /tmp/netwatch-firmware-check

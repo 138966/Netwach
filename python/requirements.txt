@@ -1,0 +1,3 @@
+# El puente de App Lab utiliza arduino.app_utils, proporcionado por App Lab.
+# Las dependencias de aprendizaje del host se instalan fuera del contenedor,
+# en el entorno virtual indicado en el README.

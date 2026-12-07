@@ -1,0 +1,21 @@
+{
+  "release": "NetWatch_Perfiles_Historial_20261129",
+  "date": "2026-11-29",
+  "source_package": "NetWatch_Carga_Corregida_ZTE_DOCENTES (1).zip",
+  "source_package_sha256": "1618d6d94170927cf4e4dac6608ea4b45a62a60a3802b8cf027e48b5c6d1e20c",
+  "source_files_sha256": {
+    "netwatch_host.py": "aae81fe28b7a793aefd3f7b2203db0e2a39191d3b86c8a9c7843c1e930935487",
+    "netwatch_features.py": "8174fd3dd5c63370a2b1b5406aeadc8628e7d14baea4031030253e4d46f02a08"
+  },
+  "lineage": "Conserva correccion ARP; agrega olvidar red con historial conservado y consulta/mapa por perfiles.",
+  "source_bridge_sha256": "ce96d6d5916f034d8a35d0da483fd175ea1e96b9a0c337fe551f07eb72cfebac",
+  "files": {
+    "netwatch_features.py": "8dfa26b41afd0e364d4a5137ee7536927ea3190e40c02b710c8116951b754138",
+    "netwatch_network.py": "b092d98335093ad45f468e5868be9dad1e3f05673931a534c458a82f2aa5444d",
+    "netwatch_migrate.py": "4f3b7e8c370d166220bce5571529684b00315e87827203ed0bd9281881ded53b",
+    "main.py": "0ccb57ecf21745f7de297f4ba006c63745f2d0630ce7010a8b6596ad73acc4ed",
+    "netwatch_host.py": "db024143931a7de62edc2b36ba0a814eaff489174a2bc2a4bd82143cbb35f522"
+  },
+  "installer_sha256": "f68697843cefadacefbafc31d0e0090766cc9d3e6ee925db6e98cb1f1ebc1cdb",
+  "hardware_tested": false
+}
